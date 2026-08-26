@@ -182,3 +182,81 @@
     border-right-color: var(--border);
   }
 }
+
+.container {
+  padding: 10px;
+  border: 2px solid white;
+  width: 600px;
+  max-width: 90%;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  color: aliceblue;
+  align-items: center;
+  margin: 0 auto; /* center instead of margin-left: 25% */
+}
+
+input {
+  padding: 20px;
+  border: 3px double rgb(253, 251, 253);
+  border-radius: 15px;
+  background: transparent;
+  width: 100%;
+  box-sizing: border-box; /* so padding doesn't overflow the container */
+}
+
+input:hover {
+  border: 3px double rgb(99, 18, 99);
+}
+
+input:focus {
+  border: 3px solid rgb(99, 18, 99);
+  outline: none;
+}
+
+.head{
+  font-weight: 900;
+  font-size: 30px;
+  margin-bottom: 50px;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    width: 100%;
+    max-width: 85%;
+    margin: 0 auto;
+    padding: 16px;
+  }
+
+  input {
+    padding: 14px 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    max-width: 90%;
+    padding: 12px;
+  }
+
+  input {
+    padding: 12px 14px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .head{
+  font-weight: 500;
+  font-size: 20px;
+  margin-bottom: 50px;
+}
+}
+
+@media (max-width: 600px){
+    .head{
+  font-weight: 400;
+  font-size: 15px;
+  margin-bottom: 50px;
+}
+}

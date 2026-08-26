@@ -3,12 +3,31 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
+import Result from './result'
+
+const secret = Math.floor(Math.random() * 10) + 1;
 
 function App() {
   const [count, setCount] = useState(0)
 
+  const [term, setTerm] = useState("");
+
+  function handleChange(e) {
+    setTerm(e.target.value);
+  }
+
   return (
     <>
+
+      <div className='container'>
+        <div className='head'>
+          <label htmlFor='term'> Guess the Number between 1 to 10</label>
+        </div>
+        <input id='term' type='number' name='term' onChange={handleChange} />
+        <Result secret={secret} term={term}/>
+      </div>
+
+
       <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
